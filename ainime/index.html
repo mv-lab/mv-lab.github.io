@@ -93,7 +93,7 @@
         The track is <b>archival</b> — accepted papers appear in the WACV 2027 workshop proceedings / IEEE Xplore.
       </p>
       <table class="dates">
-        <tr><th>Submission deadline</th><td>October 6, 2026</td></tr>
+        <tr><th>Submission deadline</th><td>October 20, 2026 (AoE)</td></tr>
         <tr><th>Notification</th><td>October 30, 2026</td></tr>
         <tr><th>Camera-ready</th><td>November 20, 2026</td></tr>
         <tr><th>Workshop</th><td>January 4–5, 2027 · WACV Disney Springs</td></tr>
@@ -106,28 +106,111 @@
 
     <section class="container" id="challenge">
       <h2><span class="mark">挑戦</span> Anime Restoration Challenge</h2>
-      <div class="challenge-grid">
-        <img src="imgs/challenge.jpg" alt="Anime restoration before/after — low-resolution source vs. 4K upscaling">
-        <div>
-          <p>
-            Flagship challenge on
-            <a href="https://mv-lab.github.io/reanime/" target="_blank" rel="noopener"><b>Re-Anime600</b></a>:
-            video restoration and upscaling of anime, building on AIGENS at CVPR.
-            Public baselines, a leaderboard, and prizes for the top teams.
-          </p>
-          <p>
-            600 curated high-fidelity clips for NR-IQA and super-resolution —
-            the missing standard the community has been waiting for.
-          </p>
-          <p class="prizes">Results session during the workshop. Stay tuned for the challenge kit. 🏆</p>
-        </div>
-      </div>
-      <img class="teaser" src="imgs/teaser.png" alt="Re-Anime600 samples across NIQE, MANIQA, CLIPIQA, and HyperIQA">
-      <p class="dataset-notice">
-        <b>Notice.</b> We do not own the copyright of all content in this dataset. Re-Anime600 is released for <b>research purposes only</b>, based on previous works like AnimeSR.
-        Copyright holders may contact us to request removal of specific material.
+      <p class="challenge-lead">
+        The <b>AINIME Anime Restoration Challenge</b> is now open — the flagship challenge of the
+        <b>AINIME</b> workshop at <b>WACV 2027</b> (January 4–5, 2027).
+        Push anime video restoration on a curated benchmark with real prizes and archival publication for top teams.
       </p>
-      <p class="caption">Re-Anime600 — clips spanning low, median, and high quality across four NR-IQA axes.</p>
+
+      <div class="challenge-block">
+        <h3 class="challenge-h3">The task</h3>
+        <p>
+          Enhance the <b>perceptual quality</b> of anime video clips from
+          <a href="https://mv-lab.github.io/reanime/" target="_blank" rel="noopener"><b>Re-Anime600</b></a>
+          while preserving the <b>content</b>, <b>style</b>, and <b>temporal consistency</b> of the original animation.
+        </p>
+        <div class="challenge-grid">
+          <img src="imgs/challenge.jpg" alt="Anime restoration before/after — low-resolution source vs. 4K upscaling">
+          <div>
+            <p>
+              <b>Re-Anime600</b> is a curated benchmark of 600 clips with high native quality — built for rigorous
+              NR-IQA and super-resolution evaluation, not generic web video.
+            </p>
+            <ul class="challenge-stats">
+              <li><b>350</b> train clips — public after signing the data agreement</li>
+              <li><b>100</b> validation clips</li>
+              <li><b>150</b> test clips — hidden for leaderboard evaluation</li>
+            </ul>
+          </div>
+        </div>
+        <div class="teaser-wrap">
+          <img class="teaser" src="imgs/teaser.png" alt="Re-Anime600 samples across NIQE, MANIQA, CLIPIQA, and HyperIQA">
+        </div>
+        <p class="caption">Re-Anime600 — clips spanning low, median, and high quality across four NR-IQA axes.</p>
+        <p class="dataset-notice">
+          <b>Notice.</b> We do not own the copyright of all content in this dataset. Re-Anime600 is released for <b>research purposes only</b>.
+          Copyright holders may contact us to request removal of specific material.
+        </p>
+      </div>
+
+      <div class="challenge-block">
+        <h3 class="challenge-h3">Get started</h3>
+        <p class="muted">Register your team, accept the data agreement, then download train data and prepare submissions.</p>
+        <p class="challenge-actions">
+          <a class="submit-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfnYjhFO2Me3EcyD2xPB0Y_fDNgX97gcSpjFrPR17UTIuKwjw/viewform" target="_blank" rel="noopener">Register team ↗</a>
+          <a class="submit-btn hf-btn" href="https://huggingface.co/datasets/ainime-challenge/re-anime600-train" target="_blank" rel="noopener">
+            <img class="hf-logo" src="imgs/huggingface-logo.svg" alt="" width="28" height="26">
+            Train data ↓
+          </a>
+        </p>
+        <ul class="challenge-links">
+          <li>
+            <a href="https://huggingface.co/ainime-challenge" target="_blank" rel="noopener">Challenge hub on Hugging Face</a>
+            — leaderboard, rules, and updates
+          </li>
+          <li>
+            <a href="https://github.com/Zero9667/ainime-wacv2027-submission-example" target="_blank" rel="noopener">Submission example (GitHub)</a>
+            — format and packaging reference
+          </li>
+          <li>
+            Train access requires signing the <b>AINIME Challenge Data Agreement</b> on Hugging Face.
+          </li>
+        </ul>
+      </div>
+
+      <div class="challenge-block">
+        <h3 class="challenge-h3">Important dates</h3>
+        <table class="dates">
+          <tr><th>Oct 2, 2026</th><td>Challenge opens · train data available</td></tr>
+          <tr><th>Oct 2 – Oct 20</th><td>Validation phase</td></tr>
+          <tr><th>Oct 20 (AoE)</th><td>Deadline for challenge paper submission</td></tr>
+          <tr><th>Oct 21 – Oct 25</th><td>Test phase</td></tr>
+          <tr><th>Oct 28, 2026</th><td>Results announced</td></tr>
+          <tr><th>Jan 4–5, 2027</th><td>Results &amp; challenge session at AINIME · WACV Disney Springs</td></tr>
+        </table>
+      </div>
+
+      <div class="challenge-block">
+        <h3 class="challenge-h3">Prizes</h3>
+        <ul class="challenge-prizes">
+          <li>
+            <b>Special issue publication:</b> top teams will be invited to publish in a special issue of a
+            <b>Q1 Computer Science</b> journal (regular peer review).
+          </li>
+          <li>
+            <b>Workshop registration:</b> the AINIME workshop participation fee at WACV 2027 will be covered for
+            <b>one representative per winning team</b>.
+          </li>
+        </ul>
+      </div>
+
+      <div class="challenge-block">
+        <h3 class="challenge-h3">Challenge papers</h3>
+        <p>
+          Participating teams are invited to describe their method in a
+          <b>regular paper (5–8 pages</b>, excl. references), double-blind via
+          <a href="https://openreview.net/group?id=thecvf.com/WACV/2027/Workshop/AINIME" target="_blank" rel="noopener">OpenReview</a>.
+          The track is <b>archival</b> (WACV 2027 workshop proceedings / IEEE Xplore).
+          Paper deadline: <b>October 20, 2026 (AoE)</b>.
+        </p>
+      </div>
+
+      <p class="challenge-contact">
+        Challenge contact:
+        <a href="mailto:georgia.fargetta@unict.it">georgia.fargetta@unict.it</a>
+        ·
+        <a href="mailto:1000069335@studium.unict.it">1000069335@studium.unict.it</a>
+      </p>
     </section>
 
     <section class="container" id="schedule">
