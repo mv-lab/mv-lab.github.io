@@ -299,6 +299,33 @@ main { padding-bottom: 2rem; }
   color: var(--muted);
 }
 
+.schedule-logistics {
+  margin: 0 0 1.15rem;
+  padding: 1.1rem 1.2rem;
+  font-size: 1.12rem;
+  line-height: 1.58;
+  color: var(--ink);
+  background: var(--accent-soft);
+  border: 1px solid rgba(11, 110, 122, 0.22);
+  border-left: 4px solid var(--accent);
+  border-radius: 4px;
+}
+
+.schedule-logistics p {
+  margin: 0;
+}
+
+.schedule-logistics strong {
+  color: var(--accent);
+  font-weight: 650;
+}
+
+.schedule-logistics a {
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
 /* ---------- Schedule ---------- */
 .schedule {
   width: 100%;

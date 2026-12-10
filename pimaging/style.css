@@ -285,9 +285,68 @@ main { padding-bottom: 2rem; }
   color: var(--muted);
   font-style: italic;
   font-weight: 500;
+  background: #eceef1;
 }
 
-.schedule .break td:first-child { font-style: normal; }
+.schedule .break td:first-child {
+  font-style: normal;
+  color: var(--muted);
+}
+
+.schedule .slot {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.35rem;
+}
+
+.schedule .talk-title,
+.schedule summary .talk-title {
+  display: block;
+  width: fit-content;
+  margin: 0;
+  font-weight: 650;
+  color: var(--accent);
+  background: var(--accent-soft);
+  padding: 0.08rem 0.35rem;
+  border-radius: 3px;
+  line-height: 1.4;
+}
+
+.schedule .speaker {
+  margin: 0;
+  width: fit-content;
+  font-weight: 650;
+  font-size: 0.92rem;
+  color: var(--warm);
+  background: #f8efe6;
+  padding: 0.08rem 0.35rem;
+  border-radius: 3px;
+  line-height: 1.35;
+}
+
+.schedule summary {
+  display: block;
+  cursor: pointer;
+  list-style: none;
+  font-weight: 400;
+  color: inherit;
+  background: none;
+  padding: 0;
+  margin: 0;
+}
+
+.schedule summary::-webkit-details-marker { display: none; }
+.schedule summary::marker { content: ""; }
+
+.talk-abstract {
+  margin-top: 0.7rem;
+  font-weight: 400;
+  color: var(--ink);
+}
+
+.talk-abstract p { margin: 0.7rem 0 0; }
+.talk-abstract p:first-child { margin-top: 0; }
 
 /* ---------- Team ---------- */
 .team-grid {
@@ -317,6 +376,10 @@ main { padding-bottom: 2rem; }
 /* Tall portrait: face sits lower in the frame */
 .person img.photo-alvaro {
   object-position: center 62%;
+}
+
+.person img.photo-angela {
+  object-position: center 35%;
 }
 
 .person a:hover img {

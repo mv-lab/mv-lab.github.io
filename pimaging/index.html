@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,650;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,450;0,9..144,550;1,9..144,450&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=20261210b">
 </head>
 <body>
   <header class="hero">
@@ -91,19 +91,95 @@
     </section>
 
     <section class="container" id="schedule">
-      <h2>Tentative Schedule</h2>
-      <p class="muted">Full-day · Room 1006 · December 14, 2026 · times local to Osaka. Coffee and lunch follow the <a href="https://accv2026.org/conference-program/">ACCV program</a>.</p>
+      <h2>Schedule</h2>
+      <p class="muted">Full-day · Room 1006 · December 14, 2026 · times local to Osaka.</p>
       <table class="schedule">
-        <tr><td>09:30 – 10:15</td><td>Introduction, Advances in Imaging</td></tr>
-        <tr class="break"><td>10:15 – 10:30</td><td>Coffee Break</td></tr>
-        <tr><td>10:30 – 11:30</td><td>3D low-level vision</td></tr>
-        <tr class="break"><td>11:30 – 13:00</td><td>Lunch</td></tr>
-        <tr><td>13:00 – 14:00</td><td>Sensing and Robotics</td></tr>
-        <tr class="break"><td>14:00 – 14:15</td><td>Break</td></tr>
-        <tr><td>14:15 – 15:15</td><td>Invited talks</td></tr>
-        <tr class="break"><td>15:15 – 15:30</td><td>Farewell and Coffee break</td></tr>
+        <tr>
+          <td>09:00 – 09:30</td>
+          <td>
+            <div class="slot">
+              <details class="talk">
+                <summary><span class="talk-title">Image reconstruction: the hidden frontier of physical AI</span></summary>
+                <div class="talk-abstract">
+                <p>
+                  From image segmentation to physical AI and world models, every computer vision task relies on having high quality 2D/3D/4D images.
+                  Improving image quality means seeing details currently lost in blur, noise, or other artifacts.
+                  In this talk I will first introduce the motivation that the current limit of image quality lies not in the hardware but in how you reconstruct signals from raw measurements.
+                  Deep learning has revolutionised image reconstruction, but strong drawbacks in today's methods still prevent adoption in real imaging devices.
+                  I will present recent research on self-supervised learning and foundation models for image reconstruction for various applications, including satellite imaging, neural ISP, and medical imaging.
+                  I will present how researchers can play with state-of-the-art algorithms via the open-source library, DeepInverse, created and maintained by an international community of researchers and practitioners.
+                  I will conclude with some insights on how AI for imaging is gaining commercial traction across industry, science and medicine.
+                </p>
+                </div>
+              </details>
+              <p class="speaker">Blur Labs, Inria</p>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td>09:30 – 10:00</td>
+          <td>
+            <div class="slot">
+              <details class="talk">
+                <summary><span class="talk-title">The limits of human vision need not define the limits of our systems.</span></summary>
+                <div class="talk-abstract">
+                <p>
+                  <a href="https://princeton-computational-imaging.github.io/XBandNlos/" target="_blank" rel="noopener">Non-line-of-sight radar</a> sees around corners,
+                  <a href="https://light.princeton.edu/publication/lidar-transformers/" target="_blank" rel="noopener">learning-based LiDAR systems</a> recover information from weak return signals, and
+                  <a href="https://light.princeton.edu/publication/gatedrccbstereo/" target="_blank" rel="noopener">gated imaging</a> reveals spatial structures even in darkness.
+                  This talk connects these capabilities with a broader idea: perception can be designed.
+                  Rather than developing increasingly sophisticated algorithms for predefined sensor data, we can jointly design sensing hardware and signal processing around what a system actually needs to perceive.
+                </p>
+                <p>
+                  Virtual worlds become an experimental playground for this approach.
+                  <a href="https://light.princeton.edu/publication/lidar-in-the-loop-hyperparameter-optimization/" target="_blank" rel="noopener">LiDAR-in-the-loop optimization</a> and learning-based LiDAR processing already leverage computer graphics simulations and physics-based sensor models for optimization and training.
+                  Generative approaches such as <a href="https://princeton-computational-imaging.github.io/ScenarioControl/" target="_blank" rel="noopener">ScenarioControl</a> now allow us to deliberately shape the scenarios themselves.
+                  This enables us not only to develop sensors for a given world but also to generate worlds that challenge new sensing concepts and explore possibilities that would be difficult to investigate through real-world experiments alone.
+                </p>
+                <p>
+                  By doing so, we can optimize existing hardware beyond manufacturer-defined configurations and accelerate the design, virtual prototyping, and physical realization of new, application-specific sensing hardware.
+                </p>
+                <p>
+                  The fundamental question thus extends beyond the performance of individual sensors: What new systems and applications become possible when machines can see in the dark, through fog, or around corners?
+                </p>
+                </div>
+              </details>
+              <p class="speaker">Mario Bijelic, Felix Heide (Torc Robotics, Princeton)</p>
+            </div>
+          </td>
+        </tr>
+        <tr><td>10:00 – 10:30</td><td><div class="slot"><p class="talk-title">Metavision for Robotics</p><p class="speaker">Cephia AI</p></div></td></tr>
+        <tr class="break"><td>10:30 – 10:45</td><td>Coffee break</td></tr>
+        <tr><td>10:45 – 11:45</td><td><div class="slot"><p class="talk-title">Advances in Computational Imaging</p><p class="speaker">Dr. Marcos Conde</p></div></td></tr>
+        <tr class="break"><td>11:45 – 13:00</td><td>Lunch break</td></tr>
+        <tr><td>13:00 – 13:30</td><td><div class="slot"><p class="talk-title">Low-level 3D Vision</p><p class="speaker">Prof. Ziteng Cui</p></div></td></tr>
+        <tr><td>13:30 – 14:00</td><td><div class="slot"><p class="talk-title">The future of cameras</p><p class="speaker">Prof. Lin Gu</p></div></td></tr>
+        <tr><td>14:00 – 14:30</td><td><div class="slot"><p class="talk-title">Visual Perception for Embodied AI</p><p class="speaker">Prof. Angela Yao</p></div></td></tr>
+        <tr><td>14:30 – 15:00</td><td><div class="slot"><p class="talk-title">Egocentric Vision in Physical AI</p><p class="speaker">Prof. Stella Yu</p></div></td></tr>
+        <tr><td>15:00 – 15:15</td><td><div class="slot"><p class="talk-title">Closing remarks</p><p class="speaker">Organizers</p></div></td></tr>
+        <tr class="break"><td>15:15 – 16:00</td><td>Coffee Break and Networking</td></tr>
       </table>
-      <p class="note">Invited speakers will be listed as confirmations finalize.</p>
+      <p class="note">Click a talk title to read its abstract, when one is listed.</p>
+    </section>
+
+    <section class="container" id="keynotes">
+      <h2>Keynote Speakers</h2>
+      <div class="team-grid">
+        <div class="person">
+          <a href="https://www.comp.nus.edu.sg/~ayao/" target="_blank" rel="noopener">
+            <img class="photo-angela" src="imgs/angela.jpg" alt="Angela Yao">
+            <h3>Angela Yao</h3>
+            <p>National University of Singapore</p>
+          </a>
+        </div>
+        <div class="person">
+          <a href="https://web.eecs.umich.edu/~stellayu/" target="_blank" rel="noopener">
+            <img src="imgs/stella.jpg" alt="Stella Yu">
+            <h3>Stella Yu</h3>
+            <p>University of Michigan</p>
+          </a>
+        </div>
+      </div>
     </section>
 
     <section class="container" id="organizers">
@@ -113,13 +189,13 @@
           <a href="https://mv-lab.github.io/" target="_blank" rel="noopener">
             <img src="imgs/marcos.jpg" alt="Marcos V. Conde">
             <h3>Marcos V. Conde</h3>
-            <p>Univ. of Würzburg · Tenkai AI</p>
+            <p>Univ. of Würzburg</p>
           </a>
         </div>
         <div class="person">
           <img src="imgs/lev.png" alt="Lev Markhasin">
           <h3>Lev Markhasin</h3>
-          <p>Tenkai AI</p>
+          <p>Startup</p>
         </div>
         <div class="person">
           <a href="https://www.cvlai.net/" target="_blank" rel="noopener">
@@ -163,7 +239,7 @@
           <a href="https://alexisbdr.com" target="_blank" rel="noopener">
             <img src="imgs/alexis.png" alt="Alexis Baudron">
             <h3>Alexis Baudron</h3>
-            <p>Imaging Worlds</p>
+            <p>Startup</p>
           </a>
         </div>
         <div class="person">
@@ -176,15 +252,15 @@
       </div>
       <p class="committee">
         <b>Program Committee.</b>
-        Marcos V. Conde (Univ. of Würzburg · Tenkai AI),
-        Lev Markhasin (Tenkai AI),
+        Marcos V. Conde (Univ. of Würzburg),
+        Lev Markhasin (Startup),
         Radu Timofte (Univ. of Würzburg),
         Alvaro Garcia (CIDAUT AI),
         Zihao Lu (Univ. of Würzburg),
         Ziteng Cui (Univ. of Tokyo),
         Lin Gu (Tohoku Univ. / RIKEN),
         Shivansh Rao (GLASS Imaging),
-        Alexis Baudron (Imaging Worlds),
+        Alexis Baudron (Startup),
         Andrew Wang (Blur Labs),
         Feiran Li (Huawei),
         Daisuke Iso (Mercari Inc.),
