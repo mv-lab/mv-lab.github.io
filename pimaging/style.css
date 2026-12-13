@@ -261,6 +261,11 @@ main { padding-bottom: 2rem; }
 }
 
 /* ---------- Schedule ---------- */
+#schedule .schedule-chairs {
+  margin-top: 0.35rem;
+  margin-bottom: 0.25rem;
+}
+
 .schedule {
   width: 100%;
   border-collapse: collapse;
@@ -382,6 +387,10 @@ main { padding-bottom: 2rem; }
   object-position: center 35%;
 }
 
+.person img.photo-boying {
+  object-position: center 42%;
+}
+
 .person a:hover img {
   transform: translateY(-2px);
   box-shadow: 0 8px 20px rgba(20, 24, 31, 0.12);
@@ -407,6 +416,10 @@ main { padding-bottom: 2rem; }
   font-size: 0.98rem;
   line-height: 1.6;
   color: #2a323c;
+}
+
+.committee.chairs-follow {
+  margin-top: 0.85rem;
 }
 
 .contact {

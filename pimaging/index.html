@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,650;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,450;0,9..144,550;1,9..144,450&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261210b">
+  <link rel="stylesheet" href="style.css?v=20261213b">
 </head>
 <body>
   <header class="hero">
@@ -93,6 +93,7 @@
     <section class="container" id="schedule">
       <h2>Schedule</h2>
       <p class="muted">Full-day · Room 1006 · December 14, 2026 · times local to Osaka.</p>
+      <p class="muted schedule-chairs">Chairs. Ziteng Cui (in-person), Marcos V. Conde (remote).</p>
       <table class="schedule">
         <tr>
           <td>09:00 – 09:30</td>
@@ -144,16 +145,35 @@
                 </p>
                 </div>
               </details>
-              <p class="speaker">Mario Bijelic, Felix Heide (Torc Robotics, Princeton)</p>
+              <p class="speaker">Torc Robotics, Princeton</p>
             </div>
           </td>
         </tr>
-        <tr><td>10:00 – 10:30</td><td><div class="slot"><p class="talk-title">Metavision for Robotics</p><p class="speaker">Cephia AI</p></div></td></tr>
+        <tr>
+          <td>10:00 – 10:30</td>
+          <td>
+            <div class="slot">
+              <details class="talk">
+                <summary><span class="talk-title">Neural Nanophotonics for Physical AI</span></summary>
+                <div class="talk-abstract">
+                <p>
+                  Although optical design is a mature field, the introduction of novel optical devices such as metasurfaces will require a concurrent introduction of new design methods.
+                  Coincident with the invention of these new light-shaping tools is the rise of artificial intelligence, specifically deep learning with neural networks.
+                  In this talk, I will present my research on differentiable wave propagation and its application to cameras and displays.
+                  Specifically, the optical components are treated as differentiable layers, akin to neural network layers, that can be trained jointly with the computational blocks of the imaging/display system.
+                  I will show how this framework can be used to design salt-sized metasurface optics, commercial camera optics, and étendue expanding optics for holographic displays.
+                </p>
+                </div>
+              </details>
+              <p class="speaker">Cephia AI</p>
+            </div>
+          </td>
+        </tr>
         <tr class="break"><td>10:30 – 10:45</td><td>Coffee break</td></tr>
         <tr><td>10:45 – 11:45</td><td><div class="slot"><p class="talk-title">Advances in Computational Imaging</p><p class="speaker">Dr. Marcos Conde</p></div></td></tr>
         <tr class="break"><td>11:45 – 13:00</td><td>Lunch break</td></tr>
-        <tr><td>13:00 – 13:30</td><td><div class="slot"><p class="talk-title">Low-level 3D Vision</p><p class="speaker">Prof. Ziteng Cui</p></div></td></tr>
-        <tr><td>13:30 – 14:00</td><td><div class="slot"><p class="talk-title">The future of cameras</p><p class="speaker">Prof. Lin Gu</p></div></td></tr>
+        <tr><td>13:00 – 13:30</td><td><div class="slot"><p class="talk-title">Seeing Like a Machine: Rethinking Visual Sensing from Camera Sensor to Robot</p><p class="speaker">Prof. Ziteng Cui</p></div></td></tr>
+        <tr><td>13:30 – 14:00</td><td><div class="slot"><p class="talk-title">Geometry Meets Transformer: Towards World Models</p><p class="speaker">Boying Li</p></div></td></tr>
         <tr><td>14:00 – 14:30</td><td><div class="slot"><p class="talk-title">Visual Perception for Embodied AI</p><p class="speaker">Prof. Angela Yao</p></div></td></tr>
         <tr><td>14:30 – 15:00</td><td><div class="slot"><p class="talk-title">Egocentric Vision in Physical AI</p><p class="speaker">Prof. Stella Yu</p></div></td></tr>
         <tr><td>15:00 – 15:15</td><td><div class="slot"><p class="talk-title">Closing remarks</p><p class="speaker">Organizers</p></div></td></tr>
@@ -179,11 +199,18 @@
             <p>University of Michigan</p>
           </a>
         </div>
+        <div class="person">
+          <a href="https://leeby68.github.io/" target="_blank" rel="noopener">
+            <img class="photo-boying" src="imgs/boying.webp" alt="Boying Li">
+            <h3>Boying Li</h3>
+            <p>Monash University</p>
+          </a>
+        </div>
       </div>
     </section>
 
     <section class="container" id="organizers">
-      <h2>Organizers</h2>
+      <h2>Organizers &amp; PC</h2>
       <div class="team-grid">
         <div class="person">
           <a href="https://mv-lab.github.io/" target="_blank" rel="noopener">
@@ -193,9 +220,23 @@
           </a>
         </div>
         <div class="person">
+          <a href="https://cuiziteng.github.io" target="_blank" rel="noopener">
+            <img src="imgs/ziteng.jpeg" alt="Ziteng Cui">
+            <h3>Ziteng Cui</h3>
+            <p>Uni Tokyo, HKPU</p>
+          </a>
+        </div>
+        <div class="person">
           <img src="imgs/lev.png" alt="Lev Markhasin">
           <h3>Lev Markhasin</h3>
           <p>Startup</p>
+        </div>
+        <div class="person">
+          <a href="https://alexisbdr.com" target="_blank" rel="noopener">
+            <img src="imgs/alexis.png" alt="Alexis Baudron">
+            <h3>Alexis Baudron</h3>
+            <p>Startup</p>
+          </a>
         </div>
         <div class="person">
           <a href="https://www.cvlai.net/" target="_blank" rel="noopener">
@@ -210,16 +251,19 @@
           <p>CIDAUT AI</p>
         </div>
         <div class="person">
+          <img src="imgs/paula.jpg" alt="Paula Garrido">
+          <h3>Paula Garrido</h3>
+          <p>CIDAUT AI</p>
+        </div>
+        <div class="person">
+          <img src="imgs/daniel-feijoo.jpg" alt="Daniel Feijoo">
+          <h3>Daniel Feijoo</h3>
+          <p>CIDAUT AI</p>
+        </div>
+        <div class="person">
           <img src="imgs/zihao.jpg" alt="Zihao Lu">
           <h3>Zihao Lu</h3>
           <p>Univ. of Würzburg</p>
-        </div>
-        <div class="person">
-          <a href="https://cuiziteng.github.io" target="_blank" rel="noopener">
-            <img src="imgs/ziteng.jpeg" alt="Ziteng Cui">
-            <h3>Ziteng Cui</h3>
-            <p>Univ. of Tokyo</p>
-          </a>
         </div>
         <div class="person">
           <a href="https://sites.google.com/view/linguedu/home" target="_blank" rel="noopener">
@@ -236,28 +280,40 @@
           </a>
         </div>
         <div class="person">
-          <a href="https://alexisbdr.com" target="_blank" rel="noopener">
-            <img src="imgs/alexis.png" alt="Alexis Baudron">
-            <h3>Alexis Baudron</h3>
-            <p>Startup</p>
-          </a>
-        </div>
-        <div class="person">
           <a href="https://andrewwango.github.io/about/" target="_blank" rel="noopener">
             <img src="imgs/andrew.jpg" alt="Andrew Wang">
             <h3>Andrew Wang</h3>
             <p>Blur Labs</p>
           </a>
         </div>
+        <div class="person">
+          <a href="https://ethan-tseng.github.io/" target="_blank" rel="noopener">
+            <img src="imgs/ethan.jpg" alt="Ethan Tseng">
+            <h3>Ethan Tseng</h3>
+            <p>Cephia</p>
+          </a>
+        </div>
+        <div class="person">
+          <a href="http://mariobijelic.de/wordpress/" target="_blank" rel="noopener">
+            <img src="imgs/mario.jpg" alt="Mario Bijelic">
+            <h3>Mario Bijelic</h3>
+            <p>Torc Robotics, Princeton</p>
+          </a>
+        </div>
       </div>
       <p class="committee">
+        <b>Chairs.</b>
+        Ziteng Cui (in-person),
+        Marcos V. Conde (remote).
+      </p>
+      <p class="committee chairs-follow">
         <b>Program Committee.</b>
         Marcos V. Conde (Univ. of Würzburg),
         Lev Markhasin (Startup),
         Radu Timofte (Univ. of Würzburg),
         Alvaro Garcia (CIDAUT AI),
         Zihao Lu (Univ. of Würzburg),
-        Ziteng Cui (Univ. of Tokyo),
+        Ziteng Cui (Uni Tokyo, HKPU),
         Lin Gu (Tohoku Univ. / RIKEN),
         Shivansh Rao (GLASS Imaging),
         Alexis Baudron (Startup),
@@ -269,7 +325,7 @@
         Tatsuya Harada (UTokyo).
       </p>
       <p class="contact">
-        Primary contact: <a href="mailto:marcosvc@tenkai.ai">marcosvc@tenkai.ai</a>
+        Primary contact: <a href="mailto:marcos.conde@uni-wuerzburg.de">marcos.conde@uni-wuerzburg.de</a>
         · Official listing:
         <a href="https://accv2026.org/workshops/" target="_blank" rel="noopener">ACCV 2026 Workshops</a>
       </p>

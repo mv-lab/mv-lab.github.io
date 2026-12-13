@@ -315,6 +315,11 @@ main { padding-bottom: 2rem; }
   margin: 0;
 }
 
+#schedule .schedule-chairs {
+  margin-top: 0.85rem;
+  margin-bottom: 0;
+}
+
 .schedule-logistics strong {
   color: var(--accent);
   font-weight: 650;
